@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.venv
+venv/
+
+# Learned data (ASEv memory)
+learned_foods.json
+learned_nutrition.json
+learned_recipes.json
+
+# OS
+.DS_Store
